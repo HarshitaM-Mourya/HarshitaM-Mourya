@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hey, I'm Harshita 👋
 
-<!--
-**HarshitaM-Mourya/HarshitaM-Mourya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛡️ Cybersecurity student | 💻 Developer | 🎮 Exploring Game Dev | 🎨 Learning Animation
 
-Here are some ideas to get you started:
+I'm currently in the learning stage, exploring cybersecurity, development, AI, game development, and animation — figuring things out one project at a time. 🌱
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently Learning
+- 🛡️ Cybersecurity
+- 💻 Programming & Web Development
+- 🤖 AI & emerging technologies
+- 🎮 Game Development
+- 🎨 Animation
+
+### 🚀 I'm Interested In
+- Cybersecurity & CTFs
+- Building creative tech projects
+- AI & automation
+- UI/UX & design
+- Learning how things work by building them
+
+### ⚡ Fun Fact
+I don't even play that many games... but I'm learning how to make them anyway. ☠️
